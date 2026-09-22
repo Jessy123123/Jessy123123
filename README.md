@@ -2,7 +2,7 @@
 
 **`AI & ML Enthusiast · Student`**
 
-I'm a Computer Science student with a strong interest in Unity, Artificial Intelligence, and Machine Learning. I love experimenting with new technologies and expanding my knowledge through hands-on projects.
+I'm a Computer Science student with a strong interest in Artificial Intelligence and Machine Learning. I love experimenting with new technologies and expanding my knowledge through hands-on projects.
 
 ---
 
